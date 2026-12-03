@@ -5,6 +5,22 @@ description: A collection of 3rd party API service providers
 
 API service providers simplify interaction with the Ronin network by offering API endpoints for accessing and managing blockchain data. Developers can use these APIs to retrieve transaction data, access Wallet information or to obtain information about NFTs or other tokens, without the need to maintain their own nodes and infrastructure.
 
+## CoinStats
+
+[coinstats.app/api](https://coinstats.app/api?utm_source=ronin&utm_medium=ecosystem_listing)
+
+CoinStats provides a REST API for wallet balances and DeFi positions on 120+ blockchains, including Ronin (connection ID `ronin-wallet`), plus token prices and market data from 200+ exchanges.
+
+|                |     |
+| -------------- | --- |
+| Free trial     | ✅  |
+| Wallet API     | ✅  |
+| NFT API        | ❌  |
+| Token API      | ✅  |
+| Price API      | ✅  |
+| Blockchain API | ❌  |
+| Testnet        | ❌  |
+
 ## GoldRush (Covalent)
 
 [goldrush.dev](https://goldrush.dev/chains/axie-ronin/)
