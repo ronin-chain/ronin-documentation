@@ -5,11 +5,11 @@ description: A collection of 3rd party API service providers
 
 API service providers simplify interaction with the Ronin network by offering API endpoints for accessing and managing blockchain data. Developers can use these APIs to retrieve transaction data, access Wallet information or to obtain information about NFTs or other tokens, without the need to maintain their own nodes and infrastructure.
 
-## GoldRush (Covalent)
+## GoldRush
 
-[goldrush.dev](https://goldrush.dev/chains/axie-ronin/)
+[goldrush.dev](https://goldrush.dev/docs/chains/axie-ronin/)
 
-GoldRush provides multichain APIs and toolkits for easy web3 development across 100+ chains.
+GoldRush provides blockchain data APIs for Ronin and 100+ other chains, including token balances with prices and transaction history over REST.
 
 |                |     |
 | -------------- | --- |
