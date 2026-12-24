@@ -29,7 +29,7 @@ function claim() public returns (uint256 tokenId) {
 
 The Delegate registry contract is a standalone immutable registry that stores delegated permissions from one address to another. It allows users to delegate permissions for their entire wallet, specific contracts, ERC-721 tokens, ERC-20 tokens, and ERC-1155 tokens. The contract provides a set of functions to delegate and revoke permissions, as well as to check the permissions granted to a delegate.
 
-The smart contract is available at the same address on both the Ronin mainnet and Saigon testnet: [0x00000000000000447e69651d841bd8d104bed493](https://app.roninchain.com/address/0x00000000000000447e69651d841bd8d104bed493).
+The smart contract is available at the same address on both the Ronin mainnet and Saigon testnet: [`0x00000000000000447e69651d841bd8d104bed493`](https://explorer.roninchain.com/address/0x00000000000000447e69651d841bd8d104bed493).
 
 ##### Contract interface
 

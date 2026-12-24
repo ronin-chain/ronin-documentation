@@ -5,7 +5,7 @@ description: Ronin is preparing for an upcoming hardfork that will introduce EIP
 
 Ronin is preparing for an upcoming hardfork that will introduce a base fee mechanism for gas pricing, in line with EIP-1559. This update will improve fee predictability and network efficiency by changing how gas prices are calculated.
 
-The Ronin mainnet hardfork is expected to go live on **March 17th** at block [43447600](https://app.roninchain.com/block/43447600). Saigon testnet has already been updated. We encourage you to test and adjust your applications in advance.
+The Ronin mainnet hardfork is expected to go live on **March 17** at block 43447600. Saigon testnet has already been updated. We encourage you to test and adjust your applications in advance.
 
 ## What's Changing?
 
@@ -27,7 +27,7 @@ If your application hardcodes gas prices at 20 gwei, update it to accommodate th
 
 ## How to detect if EIP-1559 is applied
 
-The Ronin mainnet hardfork is expected to go live on **March 17th** at block [43447600](https://app.roninchain.com/block/43447600). To ensure a smooth transition in your application, you can switch the logic, based on the block number or use the following methods.
+The Ronin mainnet hardfork is expected to go live on **March 17** at block 43447600. To ensure a smooth transition in your application, you can switch the logic, based on the block number or use the following methods.
 
 ### JSON RPC
 
