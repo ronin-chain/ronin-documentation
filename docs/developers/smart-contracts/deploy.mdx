@@ -6,7 +6,7 @@ description: Deploy a smart contract on the Saigon testnet using Hardhat.
 import searchForContract from "./assets/search-for-contract.png";
 import confirmVerification from "./assets/confirm-verification.png";
 
-This tutorial describes how to deploy a sample smart contract on the Saigon testnet and interact with it using the [Ronin app](https://saigon-app.roninchain.com/).
+This tutorial describes how to deploy a sample smart contract on the Saigon testnet and interact with it using the [Saigon testnet explorer](https://saigon-explorer.roninchain.com/).
 Additionally, the tutorial describes how to verify a smart contract using the Ronin Sourcify service.
 
 ## Prerequisites
@@ -142,7 +142,7 @@ Now that you have set up the environment, you can deploy your smart contract on 
    ```
 
 2. Copy the contract address. In the preceding example, our contract address is `0x2D7b763d4A86dd105d8878f31993c7995e9261A1`.
-3. Open the [Saigon testnet explorer](https://saigon-app.roninchain.com/) and paste your contract address in the search field.
+3. Open the [Saigon testnet explorer](https://saigon-explorer.roninchain.com/) and paste your contract address in the search field.
 
 4. To view your contract, select it in the list.
    <img src={searchForContract} width={400} />
@@ -159,7 +159,7 @@ make this task easier.
    yarn hardhat --network saigon sourcify --endpoint https://sourcify.roninchain.com/server
    ```
 
-2. In the [Saigon testnet explorer](https://saigon-app.roninchain.com/), search for your contract, then select the **Contracts** tab, and then notice the green checkmark. The checkmark indicates that your contract is successfully verified.
+2. In the [Saigon testnet explorer](https://saigon-explorer.roninchain.com/), search for your contract, then select the **Contracts** tab, and then notice the green checkmark. The checkmark indicates that your contract is successfully verified.
    <img src={confirmVerification} width={800} />
 
 ## See also

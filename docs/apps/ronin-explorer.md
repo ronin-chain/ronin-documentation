@@ -10,6 +10,6 @@ blockchain data, such as transactions, blocks, addresses,
 contracts, and tokens. You can use the explorer to review transaction
 history, track transaction progress, and find addresses and contracts, for example.
 
-Visit the explorer at [app.roninchain.com](https://app.roninchain.com).
+Visit the explorer at [explorer.roninchain.com](https://explorer.roninchain.com).
 
 <img src={explorer} width={1200} />

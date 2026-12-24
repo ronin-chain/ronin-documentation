@@ -57,8 +57,8 @@ For more information, check out the official [Pyth documentation](https://docs.p
 
 The Pyth Network smart contract is available at the following address:
 
-- Mainnet: [0x2880aB155794e7179c9eE2e38200202908C17B43](https://app.roninchain.com/address/0x2880ab155794e7179c9ee2e38200202908c17b43)
-- Testnet: [0xEbe57e8045F2F230872523bbff7374986E45C486](https://saigon-app.roninchain.com/address/0xEbe57e8045F2F230872523bbff7374986E45C486)
+- Mainnet: [0x2880aB155794e7179c9eE2e38200202908C17B43](https://explorer.roninchain.com/address/0x2880ab155794e7179c9ee2e38200202908c17b43)
+- Testnet: [0xEbe57e8045F2F230872523bbff7374986E45C486](https://saigon-explorer.roninchain.com/address/0xEbe57e8045F2F230872523bbff7374986E45C486)
 
 Additionally, click to access the [Pyth price-feed IDs](https://pyth.network/developers/price-feed-ids).
 
